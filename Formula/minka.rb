@@ -7,12 +7,12 @@
 class Minka < Formula
   desc "Command-line client for Minka, built for people and for AI agents"
   homepage "https://github.com/flownative/minka-cli"
-  url "git@github.com:flownative/minka-cli.git",
+  url "https://github.com/flownative/minka-cli.git",
       using:    :git,
-      tag:      "v0.60.1",
-      revision: "9e213c8d3745a0fc0575671e941fc4193d47d08d"
-  version "0.60.1"
-  license :cannot_represent
+      tag:      "v0.60.2",
+      revision: "605c4df7e8327a5f8ad5b4c19bc24477c2503f16"
+  version "0.60.2"
+  license "MIT"
 
   depends_on "go" => :build
 
