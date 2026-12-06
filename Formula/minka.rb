@@ -9,9 +9,9 @@ class Minka < Formula
   homepage "https://github.com/flownative/minka-cli"
   url "https://github.com/flownative/minka-cli.git",
       using:    :git,
-      tag:      "v0.61.0",
-      revision: "ecfa0f268aebecc47365af741ebaecf2fa9eb606"
-  version "0.61.0"
+      tag:      "v0.62.0",
+      revision: "5071a436961cc83412929b0092c9c4e9308acda4"
+  version "0.62.0"
   license "MIT"
 
   depends_on "go" => :build
